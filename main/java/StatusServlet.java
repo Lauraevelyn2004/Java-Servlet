@@ -14,11 +14,10 @@ public class StatusServlet extends HttpServlet {
         if (codeParam != null) {
             try {
                 int statusCode = Integer.parseInt(codeParam);
-                // Força o envio do código de status [cite: 19]
+                
                 response.setStatus(statusCode);
                 
                 response.setContentType("text/html;charset=UTF-8");
-                // Exemplos de tratamento das mensagens [cite: 20, 21, 22]
                 if (statusCode == 200) {
                     response.getWriter().println("<h2>Status " + statusCode + " - OK: Resposta normal.</h2>");
                 } else if (statusCode == 404) {

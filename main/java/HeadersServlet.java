@@ -17,13 +17,12 @@ public class HeadersServlet extends HttpServlet {
         out.println("<html><body>");
         out.println("<h2>Servlet 1 - Análise de Cabeçalhos</h2>");
         out.println("<ul>");
-        // Exibe cabeçalhos específicos solicitados na atividade [cite: 8, 9, 10, 11]
+      
         out.println("<li><b>Navegador (User-Agent):</b> " + request.getHeader("User-Agent") + "</li>");
         out.println("<li><b>Página de origem (Referer):</b> " + request.getHeader("Referer") + "</li>");
         out.println("<li><b>Linguagem preferida (Accept-Language):</b> " + request.getHeader("Accept-Language") + "</li>");
         out.println("<li><b>Codificações aceitas (Accept-Encoding):</b> " + request.getHeader("Accept-Encoding") + "</li>");
         
-        // Exibe IP e Versão HTTP [cite: 12, 13]
         out.println("<li><b>IP do usuário:</b> " + request.getRemoteAddr() + "</li>");
         out.println("<li><b>Versão HTTP utilizada:</b> " + request.getProtocol() + "</li>");
         out.println("</ul>");
